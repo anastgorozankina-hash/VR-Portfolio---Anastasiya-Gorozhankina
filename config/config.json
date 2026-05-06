@@ -1,0 +1,568 @@
+{
+  "VERSION": "1.0",
+  "ROOM": {
+    "GLB_PATH": "./assets/room.glb",
+    "SCALE": 10,
+    "POSITION": [
+      0,
+      0,
+      0
+    ],
+    "ROTATION": [
+      0,
+      90,
+      0
+    ]
+  },
+  "PLAYER": {
+    "HEIGHT": 1.65,
+    "START_POSITION": [
+      0,
+      0,
+      10
+    ]
+  },
+  "LIGHTS": {
+    "LIST": [
+      {
+        "TYPE": "ambient",
+        "COLOR": "#ffffff",
+        "INTENSITY": 0.0,
+        "POSITION": [
+          0,
+          0,
+          0
+        ],
+        "ROTATION": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "TYPE": "spot",
+        "COLOR": "#ffffff",
+        "INTENSITY": 0.0,
+        "DISTANCE": 30,
+        "DECAY": 2,
+        "ANGLE": 55,
+        "PENUMBRA": 0.35,
+        "POSITION": [
+          0,
+          4.2,
+          0
+        ],
+        "ROTATION": [
+          -90,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "MATERIAL_OVERRIDES": [
+    {
+      "MATERIAL_NAME": "MAT_WALL_01",
+      "COLOR": "#e8e8e8",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.95
+    },
+    {
+      "MATERIAL_NAME": "MAT_WALL_02",
+      "COLOR": "#f0f0f0",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.95
+    },
+    {
+      "MATERIAL_NAME": "MAT_WALL_03",
+      "COLOR": "#eaeaea",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.95
+    },
+    {
+      "MATERIAL_NAME": "MAT_WALL_04",
+      "COLOR": "#f5f5f5",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.95
+    },
+    {
+      "MATERIAL_NAME": "MAT_NICHE_ALL",
+      "COLOR": "#1D1D1DFF",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.48
+    },
+    {
+      "MATERIAL_NAME": "MAT_FLOOR",
+      "COLOR": "#FFFFFF",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.85
+    },
+    {
+      "MATERIAL_NAME": "MAT_CEILING",
+      "COLOR": "#f6f6f6",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.98
+    },
+    {
+      "MATERIAL_NAME": "MAT_BASEBOARD",
+      "COLOR": "#ad97421",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.7
+    },
+    {
+      "MATERIAL_NAME": "MAT_FRAME_MAIN",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+    {
+      "MATERIAL_NAME": "MAT_PAR01_A",
+      "COLOR": "#000000",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.05
+      
+    },
+    {
+      "MATERIAL_NAME": "MAT_PAR02_A",
+      "COLOR": "#000000",
+      "METALNESS": 0.0,
+      "ROUGHNESS": 0.05
+    
+    },
+    {
+      "MATERIAL_NAME": "MAT_DEC_02",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+    {
+      "MATERIAL_NAME": "MAT_DEC_03",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_03",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_09",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_10",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_11",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_12",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_13",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+     {
+      "MATERIAL_NAME": "MAT_DEC_14",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+    {
+      "MATERIAL_NAME": "MAT_FUR_08",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+    {
+      "MATERIAL_NAME": "MAT_FUR_09",
+      "COLOR": "#D3AF37",
+      "METALNESS": 1.0,
+      "ROUGHNESS": 0.0
+    },
+    {
+      "MATERIAL_NAME": "MAT_COLLIDER_WALL_ALL",
+      "TRANSPARENT": true
+    }
+    
+  ],
+  "SLOTS": [
+    {
+      "SLOT_ID": "SLOT_01",
+      "HOOK_NAME": "HOOK_01",
+      "FRAME_NAME": "FRM_01",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_02",
+      "HOOK_NAME": "HOOK_02",
+      "FRAME_NAME": "FRM_02",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_03",
+      "HOOK_NAME": "HOOK_03",
+      "FRAME_NAME": "FRM_03",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_04",
+      "HOOK_NAME": "HOOK_04",
+      "FRAME_NAME": "FRM_04",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_05",
+      "HOOK_NAME": "HOOK_05",
+      "FRAME_NAME": "FRM_05",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_06",
+      "HOOK_NAME": "HOOK_06",
+      "FRAME_NAME": "FRM_06",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_07",
+      "HOOK_NAME": "HOOK_07",
+      "FRAME_NAME": "FRM_07",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_08",
+      "HOOK_NAME": "HOOK_08",
+      "FRAME_NAME": "FRM_08",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_09",
+      "HOOK_NAME": "HOOK_09",
+      "FRAME_NAME": "FRM_09",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_10",
+      "HOOK_NAME": "HOOK_10",
+      "FRAME_NAME": "FRM_10",
+      "INNER_W": 1.21,
+      "INNER_H": 1.81,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_11",
+      "HOOK_NAME": "HOOK_11",
+      "FRAME_NAME": "FRM_11",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_12",
+      "HOOK_NAME": "HOOK_12",
+      "FRAME_NAME": "FRM_12",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_13",
+      "HOOK_NAME": "HOOK_13",
+      "FRAME_NAME": "FRM_13",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_14",
+      "HOOK_NAME": "HOOK_14",
+      "FRAME_NAME": "FRM_14",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_15",
+      "HOOK_NAME": "HOOK_15",
+      "FRAME_NAME": "FRM_15",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_16",
+      "HOOK_NAME": "HOOK_16",
+      "FRAME_NAME": "FRM_16",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_17",
+      "HOOK_NAME": "HOOK_17",
+      "FRAME_NAME": "FRM_17",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_18",
+      "HOOK_NAME": "HOOK_18",
+      "FRAME_NAME": "FRM_18",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_19",
+      "HOOK_NAME": "HOOK_19",
+      "FRAME_NAME": "FRM_19",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    },
+    {
+      "SLOT_ID": "SLOT_20",
+      "HOOK_NAME": "HOOK_20",
+      "FRAME_NAME": "FRM_20",
+      "INNER_W": 1.6,
+      "INNER_H": 1.6,
+      "IMAGE_OFFSET": 0.01
+    }
+  ],
+  "WORKS": [
+    {
+      "WORK_ID": "W0RK_01",
+      "FILE": "WORK_01.jpg",
+      "TITLE": "Часові парадокси",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2023,
+      "TECHNIQUE": "Photoshop, 2D",
+      "DESCRIPTION": "В цій роботі було зображено костюми різних історичних епох. За манекенів для костюмів було взято персонажів з роману Брема Стокера «Дракула», а семе головного героя графа Дракулу і другорядного персонажа Люсі Вестенра. Персонажі були відтворені у авторській стилізації.",
+      "SLOT_ID": "SLOT_01"
+    },
+    {
+      "WORK_ID": "W0RK_02",
+      "FILE": "WORK_02.jpg",
+      "TITLE": "Хуманізація",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2023,
+      "TECHNIQUE": "Procreate. 2D",
+      "DESCRIPTION": "В цій роботі було створено хуманізцію солодкої вати. В результаті було розроблено відповідні образи чоловічої та жіночої фігури.",
+      "SLOT_ID": "SLOT_02"
+    },
+    {
+      "WORK_ID": "W0RK_03",
+      "FILE": "WORK_03.jpg",
+      "TITLE": "Дизайн персонажа. Агнеса Шепард",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2025,
+      "TECHNIQUE": "Photoshop. 2D",
+      "DESCRIPTION": "Даний персонаж був розроблений для всесвіту комп'ютерної гри «Red dead redemption 2».",
+      "SLOT_ID": "SLOT_03"
+    },
+    {
+      "WORK_ID": "W0RK_04",
+      "FILE": "WORK_04.jpg",
+      "TITLE": "Концепт арт оточення",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2025,
+      "TECHNIQUE": "Procreate, Photoshop. 2D",
+      "DESCRIPTION": "Власні проєкти",
+      "SLOT_ID": "SLOT_04"
+    },
+    {
+      "WORK_ID": "W0RK_05",
+      "FILE": "WORK_05.jpg",
+      "TITLE": "Ігрові іконки «Witchcore»",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2026,
+      "TECHNIQUE": "Blender, Procreate. 3D, 2D",
+      "DESCRIPTION": "Цей набір ігрових іконок був створений як демонстрація моїх навичок геймдизайну.",
+      "SLOT_ID": "SLOT_05"
+    },
+    {
+      "WORK_ID": "W0RK_06",
+      "FILE": "WORK_06.jpg",
+      "TITLE": "Інктобер 2025 від VartoSchool",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2026,
+      "TECHNIQUE": "Procreate. 2D",
+      "DESCRIPTION": "Серія іллюстрацій присвячена темі стародавньої Японії. Цей інктобер був проведений VartoSchool у співпраці з Wacom та книжковим видавництвом Arthuss.",
+      "SLOT_ID": "SLOT_06"
+    },
+    {
+      "WORK_ID": "W0RK_07",
+      "FILE": "WORK_07.jpg",
+      "TITLE": "Поселення гномів. Game design",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2025,
+      "TECHNIQUE": "Clip Studio Paint, Blender, ZBrush. 2D, 3D",
+      "DESCRIPTION": "У даному проєкті було розроблено настільну гру і згодом, на основі її концепції, елементи комп'ютерної гри (ігрові екрани та 3D-моделі персонажів).",
+      "SLOT_ID": "SLOT_07"
+    },
+    {
+      "WORK_ID": "W0RK_08",
+      "FILE": "WORK_08.jpg",
+      "TITLE": "Серія плакатів для Animayo 2026 International Poster Contest",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2026,
+      "TECHNIQUE": "Procreate. 2D",
+      "DESCRIPTION": "На плакаті зображено зоряне небо, де кожна зірка – це унікальний, неповторний митець. Акцент робиться на руках, що тримають зірку, яка символізує власний творчий прогрес автора. Головна ідея полягає в тому, що митці часто порівнюють себе з іншими митцями, замість того, щоб порівнювати себе зі своїм минулим.",
+      "SLOT_ID": "SLOT_08"
+    },
+    {
+      "WORK_ID": "W0RK_09",
+      "FILE": "WORK_09.jpg",
+      "TITLE": "Власні персонажі",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2025,
+      "TECHNIQUE": "Procreate. 2D",
+      "DESCRIPTION": "Ці дизайни персонажів були створені як власні проєкти і згодом продані на аукціонах.",
+      "SLOT_ID": "SLOT_09"
+    },
+    {
+      "WORK_ID": "W0RK_10",
+      "FILE": "WORK_10.jpg",
+      "TITLE": "Комплект ювелірних прикрас «Mysterious gleams»",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2025,
+      "TECHNIQUE": "Blender. 3D",
+      "DESCRIPTION": "Цей набір прикрас створено у стилі конструктивізм та натхненно середньовічними вітражами. До набору входять сережки, кулон та каблучка. Прикраси потенційно можуть бути виготовлені з жовтого золота та вставок з кольорового скла.",
+      "SLOT_ID": "SLOT_10"
+    },
+     {
+      "WORK_ID": "WORK_11",
+      "FILE": "WORK_11.jpg",
+      "TITLE": "Руки. Анатомічна практика",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "В цій роботі було здійснено скетчинг кистей рук у різних положеннях і ракурсах. Руки були намальовані з реальних фотографій для кращого розуміння анатомії та пропорцій.",
+      "SLOT_ID": "SLOT_11"
+    },
+     {
+      "WORK_ID": "WORK_12",
+      "FILE": "WORK_12.jpg",
+      "TITLE": "Ноги. Анатомічна практика",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "В цій роботі було здійснено скетчинг стоп ніг у різних положеннях і ракурсах. Ноги були намальовані з реальних фотографій для кращого розуміння анатомії та пропорцій..",
+      "SLOT_ID": "SLOT_12"
+    },
+     {
+      "WORK_ID": "WORK_13",
+      "FILE": "WORK_13.jpg",
+      "TITLE": "Частини обличчя. Анатомічна практика",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "В цій роботі було здійснено скетчинг частин обличчя (вуха, очі, ніс, губи) у різних ракурсах.",
+      "SLOT_ID": "SLOT_13"
+    },
+     {
+      "WORK_ID": "WORK_14",
+      "FILE": "WORK_14.jpg",
+      "TITLE": "Череп людини. Анатомічна практика",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "В даній роботі було намальовано череп людини у різних ракурсах, спираючись на реальні фотографії, 3D-моделі та анатомічні посібники. Метою було краще розуміння структури черепа та його пропорцій для подальшого використання цих знань у створенні більш реалістичних зображень людських голів.",
+      "SLOT_ID": "SLOT_14"
+    },
+     {
+      "WORK_ID": "WORK_15",
+      "FILE": "WORK_15.jpg",
+      "TITLE": "Пейзаж. Цифровий живопис",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "Дана робота була намальована спираючись на референси, з метою покращення навичок пейзажної композиції, повітряної та лінійної перспективи.",
+      "SLOT_ID": "SLOT_15"
+    },
+     {
+      "WORK_ID": "WORK_16",
+      "FILE": "WORK_16.jpg",
+      "TITLE": "Інтер'єр. Скетчинг",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "В цій роботі було зображено інтер'єр, з метою покращити навички використання перспективи, кольору, світла та тіней, а також відображення різних матеріалів та фактур у малюнку. Також було важливо передати комфортну та теплу атмосферу кімнати.",
+      "SLOT_ID": "SLOT_16"
+    },
+     {
+      "WORK_ID": "WORK_17",
+      "FILE": "WORK_17.jpg",
+      "TITLE": "Інтер'єр. Скетчинг",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "В даній роботі головною задачею було правильно побудувати композицію, перспективу та передати фактуру матеріалів в інтер'єрі.",
+      "SLOT_ID": "SLOT_17"
+    },
+     {
+      "WORK_ID": "WORK_18",
+      "FILE": "WORK_18.jpg",
+      "TITLE": "Натюрморт. Цифровий живопис",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2024,
+      "TECHNIQUE": "Clip Studio Paint. 2D",
+      "DESCRIPTION": "Даний наюрморт був намальований, спираючись на реальне, створене власноруч фото. Ця робота була спрямована на покращення навичок передачі об'єму, фактур, світла та тіней у композиції.",
+      "SLOT_ID": "SLOT_18"
+    },
+     {
+      "WORK_ID": "WORK_19",
+      "FILE": "WORK_19.jpg",
+      "TITLE": "Лавалампа «Octopus»",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2023,
+      "TECHNIQUE": "Solidworks, Keyshot, Blender, Photoshop. 3D, 2D",
+      "DESCRIPTION": "Дана робота виконувалась в рамках курсового проекту за темою «Lofting у формоутворенні об'єктів. Функціональна фантазія». В результаті було розроблено лавалампу, надихаючись перетіканнями розпеченої лави та форми щупальци восьминога.",
+      "SLOT_ID": "SLOT_19"
+    },
+     {
+      "WORK_ID": "WORK_20",
+      "FILE": "WORK_20.jpg",
+      "TITLE": "Презентаційна анімація комплекту прикрас «Mysterious gleams»",
+      "AUTHOR": "Горожанкіна Анастасія",
+      "YEAR": 2025,
+      "TECHNIQUE": "Blender. 3D, анімація",
+      "DESCRIPTION": "У цій роботі представлена розкадровка презентаційної анімації комплекту прикрас «Mysterious gleams».",
+      "SLOT_ID": "SLOT_20"
+    }
+  ]
+}
